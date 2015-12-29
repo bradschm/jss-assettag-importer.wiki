@@ -29,8 +29,12 @@ Inside of the extracted zip folder, replace filename.csv with your CSV file of a
 1. Edit the csv_file_name if you are not using filename.csv  
 1. Save jss-assettag-importer.py
 
-###Run the script  
-Open Terminal or a shell window and run the python script.  
+###Get the required library and run the script  
+1. If you have pip installed, type:  
+ `sudo pip install -r requirements.txt`   
+1. If you don't have pip you can use easyInstall to get pip:   
+`sudo easy_install pip` then run `sudo pip install -r requirements.txt`   
+1. Open Terminal or a shell window and run the python script.  
 ```python /path/to/jss-assettag-importer.py```   
 Wait for a bit, this will take a while, especially in larger environments.  
  
