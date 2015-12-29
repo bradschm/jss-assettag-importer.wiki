@@ -13,7 +13,7 @@
 1. Enter a password (Save this as we will need it for the script later)  
 1. Click the Privileges Tab at the top  
 1. Under JSS Objects, Check Create and Read on Smart Computer Groups and Smart Mobile Device Groups  
-1. Check Update on Computers and Mobile Devices  
+1. Check Update on Computers, Mobile Devices, and Users  
 1. Click Save  
 
 ###Setup the CSV File
